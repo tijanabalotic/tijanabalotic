@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Tijana
 
-<!--
-**tijanabalotic/tijanabalotic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Passionate developer who enjoys building scalable and efficient applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- 🔭 Currently working on improving my backend and full-stack skills
+- 🌱 Always learning new technologies and best practices
+- ⚡ Love clean code, performance, and problem solving
+
+---
+
+## 🛠️ Tech Stack
+
+### 👨‍💻 Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,ts,cs" />
+</p>
+
+### ⚙️ Backend & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,docker,git" />
+</p>
+
+### 🗄️ Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+  <br/>
+  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+</p>
+
+---
+
+⭐️ From Tijana
